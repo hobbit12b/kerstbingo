@@ -1,0 +1,7 @@
+KERSTVAKANTIEBINGO 2026–2027
+1. Maak een GitHub-repository, bijvoorbeeld kerstbingo.
+2. Upload index.html, trekking.jpg en bingo.jpg naar de hoofdmap.
+3. Ga naar Settings > Pages, kies Deploy from a branch, main en / (root), en Save.
+4. Open de URL die GitHub Pages toont. Gebruik precies deze URL voor de QR-code op de papieren bingokaarten.
+De site toont elke dag om 08.00 uur Nederlandse tijd een volgend getal, 19 december t/m 3 januari. Geen mailadres in de code, geen opslag van persoonsgegevens. Bij bingo mailen deelnemers zelf hun foto naar Dennis.
+Let op: de vooraf bepaalde reeks staat in de broncode en kan door technisch vaardige deelnemers worden bekeken. De klok van het apparaat bepaalt wanneer een getal wordt getoond. Voor een tegen manipulatie beveiligde trekking is een server of dagelijkse publicatie nodig.
