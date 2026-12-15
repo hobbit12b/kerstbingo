@@ -1,0 +1,10 @@
+KERSTBINGO – installatie
+1. Maak een GitHub-repository met hoofdbranch main. Upload de inhoud van deze ZIP, inclusief .github/workflows/bingo.yml (verborgen map). Verwijder oude HTML-versies en oude workflows. Gebruik bij voorkeur een nieuwe repository.
+2. Settings > Secrets and variables > Actions > New repository secret. Naam: BINGO_ORDER. Value: een JSON-lijst van 18 verschillende gehele getallen 1 t/m 30. Genereer die privé op je eigen computer met Python:
+   python -c "import secrets,json; print(json.dumps(secrets.SystemRandom().sample(range(1,31),18)))"
+   Bewaar deze reeks privé als je bingokaarten erop wilt afstemmen. Plak de lijst uitsluitend in het secret, nooit in een bestand of commit. Wijzig het secret niet tijdens het spel.
+3. Settings > Pages > Source: GitHub Actions.
+4. Actions > Kerstbingo publiceren > Run workflow (main). Controleer of de publicatie slaagt.
+5. De gewone site staat op https://GEBRUIKER.github.io/REPO/ en de testsite op dezelfde URL met test/ erachter. Gebruik alleen de gewone URL voor QR-codes.
+
+17 december 2026 t/m 3 januari 2027, 00:00 Nederlandse tijd. GitHub Actions draait om 23:00 UTC, met herhaalde pogingen en inhaalmomenten. Een publicatie kan vertraagd zijn. De server bepaalt welke nummers vrijgegeven zijn, niet de apparaatdatum. De site vernieuwt de data elke 15 seconden. De testsite is zelfstandig en gebruikt demonstratiegetallen. De echte HTML werkt pas na publicatie (fetch van draws.json). Reeds getrokken getallen blijven beschikbaar. Het nummer van vandaag is na openen ook in de lokale browser onthouden. Dagnummer kan in broncode worden bekeken zodra gepubliceerd, ook vóór het krassen.
